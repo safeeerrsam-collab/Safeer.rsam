@@ -1,0 +1,2 @@
+# Safeer.rsam
+مخارن
